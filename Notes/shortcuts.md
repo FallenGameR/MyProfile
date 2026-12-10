@@ -18,3 +18,7 @@ Ctrl+Alt+W - CodeFlow
 
 Startup:
 - Winamp
+
+Black screen after monitor sleep (input works, no picture), try before reboot:
+Win+Ctrl+Shift+B - restart graphics driver
+Win+P, Home, Enter - blind switch to "PC screen only" (HDMI->VGA projector adapter steals the desktop)
