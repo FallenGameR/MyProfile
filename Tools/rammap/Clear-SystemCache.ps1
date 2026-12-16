@@ -5,12 +5,8 @@
 
 $ErrorActionPreference = "Stop"
 
-$rammap = "$env:LOCALAPPDATA\Microsoft\WinGet\Packages\Microsoft.Sysinternals.Suite_Microsoft.Winget.Source_8wekyb3d8bbwe\RAMMap.exe"
-if( -not (Test-Path $rammap) )
-{
-    $rammap = (Get-Command RAMMap64, RAMMap -ea Ignore | select -First 1).Source
-}
-if( -not $rammap ) { throw "RAMMap not found, install Microsoft.Sysinternals.Suite with winget" }
+$rammap = (Get-Command RAMMap64, RAMMap -ea Ignore | select -First 1).Source
+if( -not $rammap ) { throw "RAMMap not found, install Sysinternals Suite with winget (msstore 9P7KNL5RWT25)" }
 
 # Task Manager's "In use" is the total minus available memory
 function Get-InUseGB
